@@ -1,0 +1,19 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "date": "2026-12-26",
+  "apkUrl": "https://github.com/shariquemangani/orbit-releases/releases/download/v1.1.0/orbit-1.1.0.apk",
+  "sha256": "bcf61a18310e324900f3fc714d509b93d51420037a129c7c32393c8b64a415d4",
+  "sizeBytes": 60995094,
+  "notes": {
+    "new": [
+      "First public release of ORBIT",
+      "Track bank accounts, cash, debit cards and credit cards in rupees",
+      "Card due dates, statements and reminders on your phone",
+      "Budgets, goals, salary and bills, and monthly reports",
+      "Export to Excel or CSV, and a full backup you can restore"
+    ],
+    "fixes": [],
+    "security": []
+  }
+}
