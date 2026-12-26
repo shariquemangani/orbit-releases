@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<!-- Meant for people who are sent the link: open to them, not listed by search engines. -->
+<meta name="robots" content="noindex">
+<title>ORBIT privacy policy</title>
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="brand" href="./"><img src="icon.png" alt="" width="36" height="36">ORBIT</a>
+  <nav aria-label="Sections"><a href="./">Download page</a></nav>
+</header>
+
+<main id="main" class="wrap policy">
+  <h1>Privacy policy</h1>
+  <p class="meta date">Effective 26 December 2026</p>
+  <p>ORBIT is a personal finance tracker for Android, run by Sharique, an individual. Contact: <a href="mailto:shariquecode@gmail.com">shariquecode@gmail.com</a>.</p>
+  <p>You type in your own records. ORBIT does not connect to your bank, read your SMS or email, or move money.</p>
+
+  <h2>What ORBIT collects</h2>
+  <table>
+    <thead><tr><th scope="col">Data</th><th scope="col">Why</th></tr></thead>
+    <tbody>
+      <tr><td>Your name, email address and password, handled by Google Firebase Authentication. We never see your password.</td><td>To create and secure your account</td></tr>
+      <tr><td>Your name and what you enter: accounts, cards (names, limits, dates and optionally the last four digits; never full card numbers, CVV or PIN), transactions, categories, budgets, goals, recurring items and your settings</td><td>To provide the app</td></tr>
+      <tr><td>Receipt pictures you choose to attach</td><td>To keep them with a transaction</td></tr>
+      <tr><td>Short-lived, scrambled (keyed hash) records of email verification codes, with attempt counts</td><td>To verify your address and limit misuse; removed after about a day</td></tr>
+    </tbody>
+  </table>
+  <p>ORBIT has no advertising and no analytics or tracking tools. We do not sell your data, and we do not use it for anything but running the app.</p>
+
+  <h2>Where it is kept</h2>
+  <p>Your records (your profile with your name, what you enter and receipt pictures) are stored in Google Cloud Firestore, in its asia-south1 region in India, and cached on your phone so the app works offline.</p>
+  <p>Your sign-in details (name, email address and password) are processed by Firebase Authentication, which Google runs <strong>only in the United States</strong>.</p>
+  <p>Google encrypts data in transit and at rest. Your records are <strong>not end-to-end encrypted</strong>: whoever administers the project can technically read them.</p>
+
+  <h2>Who else handles it</h2>
+  <ul>
+    <li><strong>Google</strong> runs sign-in and the database (Firebase). When you sign in, Firebase Authentication receives your network address and a description of the app and device (the user agent), which it uses to prevent abuse; it keeps logged network addresses for a few weeks. Like any service you connect to, Google also sees your network address when the app syncs.</li>
+    <li>The app includes <strong>Firebase App Check</strong>, which sends Google an integrity check of the app and your device.</li>
+    <li><strong>Verification codes</strong> are emailed by a Google Apps Script from the operator's Gmail account. That account may keep a copy of the email sent to you.</li>
+    <li><strong>Vercel</strong> hosts this website. When you visit, Vercel sees your network address and may log it.</li>
+    <li><strong>GitHub</strong> hosts the app downloads. When you download the app, or when the app checks for or downloads an update, GitHub sees your network address and may log it. None of your records are sent.</li>
+  </ul>
+  <p>This website runs no scripts and sets no cookies of its own.</p>
+
+  <h2>Google account access by the code sender</h2>
+  <p>The email code script runs under the operator's own Google account, and only the operator grants it access. It uses that access to send the code email, to mark your address as verified in Firebase, and to remove old code records on a timer. It does not ask you for access to your Google account and does not read any Gmail, Drive or contacts.</p>
+
+  <h2>On your phone</h2>
+  <p>Fingerprint and face unlock are checked by your phone; ORBIT never receives them. Reminders are created on the phone. Logging out removes the app's copy of your records from the phone. Backup, Excel and CSV files that you save or share are not encrypted and are yours to protect.</p>
+
+  <h2>Keeping and deleting</h2>
+  <p>Your data is kept until you delete it. <strong>Profile → Security → Your data → Delete account</strong> removes your records and your sign-in. Google then removes the sign-in data from its live and backup systems within 180 days. If you cannot open the app, write to <a href="mailto:shariquecode@gmail.com">shariquecode@gmail.com</a> from the address on the account and ask for deletion. You can take a copy of your data first from <strong>Profile → Export</strong> (Excel or CSV) or <strong>Profile → Backup and restore</strong>.</p>
+
+  <h2>Your questions and requests</h2>
+  <p>Write to the address above to ask what is held about you, to have it corrected or deleted, or to complain about how it is handled.</p>
+
+  <h2>Children</h2>
+  <p>ORBIT is not intended for anyone under 18.</p>
+
+  <h2>Changes</h2>
+  <p>Changes are posted on this page with a new effective date.</p>
+</main>
+
+<footer class="wrap">
+  <p class="links"><a href="./">Back to the download page</a></p>
+</footer>
+</body>
+</html>
