@@ -19,7 +19,7 @@
 
 <main id="main" class="wrap policy">
   <h1>Privacy policy</h1>
-  <p class="meta date">Effective 26 December 2026</p>
+  <p class="meta date">Effective 27 December 2026</p>
   <p>ORBIT is a personal finance tracker for Android, run by Sharique, an individual. Contact: <a href="mailto:shariquecode@gmail.com">shariquecode@gmail.com</a>.</p>
   <p>You type in your own records. ORBIT does not connect to your bank, read your SMS or email, or move money.</p>
 
@@ -29,14 +29,14 @@
     <tbody>
       <tr><td>Your name, email address and password, handled by Google Firebase Authentication. We never see your password.</td><td>To create and secure your account</td></tr>
       <tr><td>Your name and what you enter: accounts, cards (names, limits, dates and optionally the last four digits; never full card numbers, CVV or PIN), transactions, categories, budgets, goals, recurring items and your settings</td><td>To provide the app</td></tr>
-      <tr><td>Receipt pictures you choose to attach</td><td>To keep them with a transaction</td></tr>
+      <tr><td>Receipt pictures attached with an earlier version of the app. The app can no longer add or show them.</td><td>Still stored until you delete your account, which erases them</td></tr>
       <tr><td>Short-lived, scrambled (keyed hash) records of email verification codes, with attempt counts</td><td>To verify your address and limit misuse; removed after about a day</td></tr>
     </tbody>
   </table>
   <p>ORBIT has no advertising and no analytics or tracking tools. We do not sell your data, and we do not use it for anything but running the app.</p>
 
   <h2>Where it is kept</h2>
-  <p>Your records (your profile with your name, what you enter and receipt pictures) are stored in Google Cloud Firestore, in its asia-south1 region in India, and cached on your phone so the app works offline.</p>
+  <p>Your records (your profile with your name, what you enter, and any receipt pictures attached with an earlier version) are stored in Google Cloud Firestore, in its asia-south1 region in India, and cached on your phone so the app works offline.</p>
   <p>Your sign-in details (name, email address and password) are processed by Firebase Authentication, which Google runs <strong>only in the United States</strong>.</p>
   <p>Google encrypts data in transit and at rest. Your records are <strong>not end-to-end encrypted</strong>: whoever administers the project can technically read them.</p>
 
@@ -44,6 +44,7 @@
   <ul>
     <li><strong>Google</strong> runs sign-in and the database (Firebase). When you sign in, Firebase Authentication receives your network address and a description of the app and device (the user agent), which it uses to prevent abuse; it keeps logged network addresses for a few weeks. Like any service you connect to, Google also sees your network address when the app syncs.</li>
     <li>The app includes <strong>Firebase App Check</strong>, which sends Google an integrity check of the app and your device.</li>
+    <li>The app uses <strong>Firebase Cloud Messaging</strong> to tell you that a new version is out. Google gives your installation of ORBIT an identifier (a Firebase installation ID) and a message address, and uses them to deliver the message; it also sees your network address. Your phone listens for the message only while <strong>Allow reminders</strong> is on and you are logged in. The message is the same for everyone and holds none of your records. Google keeps an installation ID until it is deleted, and then removes it from its live and backup systems within 180 days. To ask about deleting yours, write to the address above.</li>
     <li><strong>Verification codes</strong> are emailed by a Google Apps Script from the operator's Gmail account. That account may keep a copy of the email sent to you.</li>
     <li><strong>Vercel</strong> hosts this website. When you visit, Vercel sees your network address and may log it.</li>
     <li><strong>GitHub</strong> hosts the app downloads. When you download the app, or when the app checks for or downloads an update, GitHub sees your network address and may log it. None of your records are sent.</li>

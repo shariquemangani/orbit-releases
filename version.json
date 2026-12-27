@@ -1,19 +1,34 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "date": "2026-12-26",
-  "apkUrl": "https://github.com/shariquemangani/orbit-releases/releases/download/v1.1.0/orbit-1.1.0.apk",
-  "sha256": "bcf61a18310e324900f3fc714d509b93d51420037a129c7c32393c8b64a415d4",
-  "sizeBytes": 60995094,
+  "versionCode": 4,
+  "versionName": "1.2.0",
+  "date": "2026-12-28",
+  "apkUrl": "https://github.com/shariquemangani/orbit-releases/releases/download/v1.2.0/orbit-1.2.0.apk",
+  "sha256": "600fcb2e2cd789892ebe9c0afa9f30b796d80c0d9f5c7adceef1cd9bad765172",
+  "sizeBytes": 60818988,
   "notes": {
     "new": [
-      "First public release of ORBIT",
-      "Track bank accounts, cash, debit cards and credit cards in rupees",
-      "Card due dates, statements and reminders on your phone",
-      "Budgets, goals, salary and bills, and monthly reports",
-      "Export to Excel or CSV, and a full backup you can restore"
+      "Adding money is one short screen: expenses, income, card purchases, card repayments and transfers",
+      "A + button on Activity and Cards to add things quickly",
+      "Cards now shows your credit and debit cards together",
+      "Tap any entry to see its details, edit it or reverse it",
+      "While recording a card repayment you can add a late fee or interest the bank charged",
+      "Rotation shows what you withdrew, the charges, and what to repay by when",
+      "Bank words throughout, such as Debit, Credit, Outstanding and Minimum due",
+      "Receipt pictures have been removed. Ones you added before are kept until you delete your account",
+      "When a new version is out, ORBIT opens the update screen as it starts. Tap Later to carry on",
+      "ORBIT can notify you about new versions even when it is closed, if Allow reminders is on"
     ],
-    "fixes": [],
+    "fixes": [
+      "A card bill is no longer shown as overdue when at least the minimum due was paid on time",
+      "Rotation totals include repayments saved from Home or Cards, and count a two-card round once",
+      "Restoring a backup no longer counts an edited or reversed entry twice",
+      "Report categories now add up to the total",
+      "Tapping a group of reminders no longer opens Home and clears them all",
+      "If you stopped deleting your account and kept it, Home no longer shows a negative balance",
+      "Choices that discard, archive or remove something now show in red",
+      "Day-of-month buttons are easier to tap on small phones",
+      "Download sizes now match what your phone shows"
+    ],
     "security": []
   }
 }
