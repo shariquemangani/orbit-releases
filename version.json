@@ -1,20 +1,116 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.1",
+  "versionCode": 6,
+  "versionName": "1.2.2",
   "date": "2026-12-28",
-  "apkUrl": "https://github.com/shariquemangani/orbit-releases/releases/download/v1.2.1/orbit-1.2.1.apk",
-  "sha256": "b623dfcd99460592b60542be56bcde3fb33a4a3f0939d672ac6fdf67755f6d72",
-  "sizeBytes": 60687337,
+  "apkUrl": "https://github.com/shariquemangani/orbit-releases/releases/download/v1.2.2/orbit-1.2.2.apk",
+  "sha256": "1d19352bcca4c196246c1a95a160f9ca1dd169f5666507ba2dfe2f9ab31fea28",
+  "sizeBytes": 60839077,
   "notes": {
     "new": [
-      "A new tab bar: the highlight slides and the pages glide as you switch"
+      "1.2.2: ORBIT now tells you about a new version by itself, even when it is closed, if Allow reminders is on",
+      "1.2.2: If you are several versions behind, the update screen shows what changed in each one",
+      "1.2.1: A new tab bar: the highlight slides and the pages glide as you switch",
+      "1.2.0: Adding money is one short screen: expenses, income, card purchases, card repayments and transfers",
+      "1.2.0: A + button on Activity and Cards to add things quickly",
+      "1.2.0: Cards now shows your credit and debit cards together",
+      "1.2.0: Tap any entry to see its details, edit it or reverse it",
+      "1.2.0: While recording a card repayment you can add a late fee or interest the bank charged",
+      "1.2.0: Rotation shows what you withdrew, the charges, and what to repay by when",
+      "1.2.0: Bank words throughout, such as Debit, Credit, Outstanding and Minimum due",
+      "1.2.0: Receipt pictures have been removed. Ones you added before are kept until you delete your account",
+      "1.2.0: When a new version is out, ORBIT opens the update screen as it starts. Tap Later to carry on",
+      "1.2.0: ORBIT can notify you about new versions even when it is closed, if Allow reminders is on"
     ],
     "fixes": [
-      "Deleting your account now rides out a brief loss of connection, and says why if it stops",
-      "ORBIT asks for your fingerprint or screen lock before deleting your account",
-      "Opening ORBIT goes to the animated screen without showing the app icon first",
-      "On Home, Available balance now sits on one centred line"
+      "1.2.1: Deleting your account now rides out a brief loss of connection, and says why if it stops",
+      "1.2.1: ORBIT asks for your fingerprint or screen lock before deleting your account",
+      "1.2.1: Opening ORBIT goes to the animated screen without showing the app icon first",
+      "1.2.1: On Home, Available balance now sits on one centred line",
+      "1.2.0: A card bill is no longer shown as overdue when at least the minimum due was paid on time",
+      "1.2.0: Rotation totals include repayments saved from Home or Cards, and count a two-card round once",
+      "1.2.0: Restoring a backup no longer counts an edited or reversed entry twice",
+      "1.2.0: Report categories now add up to the total",
+      "1.2.0: Tapping a group of reminders no longer opens Home and clears them all",
+      "1.2.0: If you stopped deleting your account and kept it, Home no longer shows a negative balance",
+      "1.2.0: Choices that discard, archive or remove something now show in red",
+      "1.2.0: Day-of-month buttons are easier to tap on small phones",
+      "1.2.0: Download sizes now match what your phone shows"
     ],
     "security": []
-  }
+  },
+  "history": [
+    {
+      "versionCode": 6,
+      "versionName": "1.2.2",
+      "notes": {
+        "new": [
+          "ORBIT now tells you about a new version by itself, even when it is closed, if Allow reminders is on",
+          "If you are several versions behind, the update screen shows what changed in each one"
+        ],
+        "fixes": [],
+        "security": []
+      }
+    },
+    {
+      "versionCode": 5,
+      "versionName": "1.2.1",
+      "notes": {
+        "new": [
+          "A new tab bar: the highlight slides and the pages glide as you switch"
+        ],
+        "fixes": [
+          "Deleting your account now rides out a brief loss of connection, and says why if it stops",
+          "ORBIT asks for your fingerprint or screen lock before deleting your account",
+          "Opening ORBIT goes to the animated screen without showing the app icon first",
+          "On Home, Available balance now sits on one centred line"
+        ],
+        "security": []
+      }
+    },
+    {
+      "versionCode": 4,
+      "versionName": "1.2.0",
+      "notes": {
+        "new": [
+          "Adding money is one short screen: expenses, income, card purchases, card repayments and transfers",
+          "A + button on Activity and Cards to add things quickly",
+          "Cards now shows your credit and debit cards together",
+          "Tap any entry to see its details, edit it or reverse it",
+          "While recording a card repayment you can add a late fee or interest the bank charged",
+          "Rotation shows what you withdrew, the charges, and what to repay by when",
+          "Bank words throughout, such as Debit, Credit, Outstanding and Minimum due",
+          "Receipt pictures have been removed. Ones you added before are kept until you delete your account",
+          "When a new version is out, ORBIT opens the update screen as it starts. Tap Later to carry on",
+          "ORBIT can notify you about new versions even when it is closed, if Allow reminders is on"
+        ],
+        "fixes": [
+          "A card bill is no longer shown as overdue when at least the minimum due was paid on time",
+          "Rotation totals include repayments saved from Home or Cards, and count a two-card round once",
+          "Restoring a backup no longer counts an edited or reversed entry twice",
+          "Report categories now add up to the total",
+          "Tapping a group of reminders no longer opens Home and clears them all",
+          "If you stopped deleting your account and kept it, Home no longer shows a negative balance",
+          "Choices that discard, archive or remove something now show in red",
+          "Day-of-month buttons are easier to tap on small phones",
+          "Download sizes now match what your phone shows"
+        ],
+        "security": []
+      }
+    },
+    {
+      "versionCode": 2,
+      "versionName": "1.1.0",
+      "notes": {
+        "new": [
+          "First public release of ORBIT",
+          "Track bank accounts, cash, debit cards and credit cards in rupees",
+          "Card due dates, statements and reminders on your phone",
+          "Budgets, goals, salary and bills, and monthly reports",
+          "Export to Excel or CSV, and a full backup you can restore"
+        ],
+        "fixes": [],
+        "security": []
+      }
+    }
+  ]
 }
