@@ -4,7 +4,7 @@ ORBIT is a personal money and credit card tracker for Android, in rupees: bank a
 debit and credit cards, due dates, budgets, goals and reports. You type in your own records.
 It does not connect to your bank, read your SMS or email, or move money.
 
-**Latest version: 1.2.1**
+**Latest version: 1.2.2**
 
 ## Download
 
@@ -22,10 +22,22 @@ Needs Android 7.0 or newer on a 64-bit phone. ORBIT is not on Google Play.
 
 ## Update
 
-Open **Profile**, then **App update**. The new version installs over the old one and your records stay.
+From 1.2.2, ORBIT tells you about a new version by itself if **Allow reminders** is on; it checks a few
+times a day, so it can take some hours. You can also open **Profile**, then **App update**, at any time.
+The new version installs over the old one and your records stay.
 Do not uninstall first.
 
 ## What changed in each version
+
+### 1.2.2 (28 December 2026)
+
+**New**
+
+- ORBIT now tells you about a new version by itself, even when it is closed, if Allow reminders is on
+- If you are several versions behind, the update screen shows what changed in each one
+
+[orbit-1.2.2.apk](https://github.com/shariquemangani/orbit-releases/releases/download/v1.2.2/orbit-1.2.2.apk), 58 MB  
+SHA-256: `1d19352bcca4c196246c1a95a160f9ca1dd169f5666507ba2dfe2f9ab31fea28`
 
 ### 1.2.1 (28 December 2026)
 
@@ -91,7 +103,7 @@ SHA-256: `bcf61a18310e324900f3fc714d509b93d51420037a129c7c32393c8b64a415d4`
 Compare the file's SHA-256 with the one listed for its version above. On Windows:
 
 ```powershell
-Get-FileHash .\orbit-1.2.1.apk -Algorithm SHA256
+Get-FileHash .\orbit-1.2.2.apk -Algorithm SHA256
 ```
 
 Every ORBIT release is signed with the same key. Its certificate SHA-256 fingerprint is:
