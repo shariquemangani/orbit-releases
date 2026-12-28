@@ -1,33 +1,19 @@
 {
-  "versionCode": 4,
-  "versionName": "1.2.0",
+  "versionCode": 5,
+  "versionName": "1.2.1",
   "date": "2026-12-28",
-  "apkUrl": "https://github.com/shariquemangani/orbit-releases/releases/download/v1.2.0/orbit-1.2.0.apk",
-  "sha256": "600fcb2e2cd789892ebe9c0afa9f30b796d80c0d9f5c7adceef1cd9bad765172",
-  "sizeBytes": 60818988,
+  "apkUrl": "https://github.com/shariquemangani/orbit-releases/releases/download/v1.2.1/orbit-1.2.1.apk",
+  "sha256": "b623dfcd99460592b60542be56bcde3fb33a4a3f0939d672ac6fdf67755f6d72",
+  "sizeBytes": 60687337,
   "notes": {
     "new": [
-      "Adding money is one short screen: expenses, income, card purchases, card repayments and transfers",
-      "A + button on Activity and Cards to add things quickly",
-      "Cards now shows your credit and debit cards together",
-      "Tap any entry to see its details, edit it or reverse it",
-      "While recording a card repayment you can add a late fee or interest the bank charged",
-      "Rotation shows what you withdrew, the charges, and what to repay by when",
-      "Bank words throughout, such as Debit, Credit, Outstanding and Minimum due",
-      "Receipt pictures have been removed. Ones you added before are kept until you delete your account",
-      "When a new version is out, ORBIT opens the update screen as it starts. Tap Later to carry on",
-      "ORBIT can notify you about new versions even when it is closed, if Allow reminders is on"
+      "A new tab bar: the highlight slides and the pages glide as you switch"
     ],
     "fixes": [
-      "A card bill is no longer shown as overdue when at least the minimum due was paid on time",
-      "Rotation totals include repayments saved from Home or Cards, and count a two-card round once",
-      "Restoring a backup no longer counts an edited or reversed entry twice",
-      "Report categories now add up to the total",
-      "Tapping a group of reminders no longer opens Home and clears them all",
-      "If you stopped deleting your account and kept it, Home no longer shows a negative balance",
-      "Choices that discard, archive or remove something now show in red",
-      "Day-of-month buttons are easier to tap on small phones",
-      "Download sizes now match what your phone shows"
+      "Deleting your account now rides out a brief loss of connection, and says why if it stops",
+      "ORBIT asks for your fingerprint or screen lock before deleting your account",
+      "Opening ORBIT goes to the animated screen without showing the app icon first",
+      "On Home, Available balance now sits on one centred line"
     ],
     "security": []
   }
