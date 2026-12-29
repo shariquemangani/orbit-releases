@@ -1,12 +1,21 @@
 {
-  "versionCode": 6,
-  "versionName": "1.2.2",
-  "date": "2026-12-28",
-  "apkUrl": "https://github.com/shariquemangani/orbit-releases/releases/download/v1.2.2/orbit-1.2.2.apk",
-  "sha256": "1d19352bcca4c196246c1a95a160f9ca1dd169f5666507ba2dfe2f9ab31fea28",
-  "sizeBytes": 60839077,
+  "versionCode": 7,
+  "versionName": "1.3.0",
+  "date": "2026-12-29",
+  "apkUrl": "https://github.com/shariquemangani/orbit-releases/releases/download/v1.3.0/orbit-1.3.0.apk",
+  "sha256": "afc86997417c5ba8fc53b9b5eaf788e916e74fc3795f65c2c2271af648cd322e",
+  "sizeBytes": 60953909,
   "notes": {
     "new": [
+      "1.3.0: Home now shows swipeable due cards for the current bill cycle, colour-coded by days left with a quick Pay button",
+      "1.3.0: Home cards now share the same full card face as the Cards tab, with outstanding, current due, due date and limit meter inside",
+      "1.3.0: A new 6-month Card statement screen with filters and downloadable statements",
+      "1.3.0: Current due now resets automatically each month, with a simpler popup to set, lock or reset it and a green Paid badge once settled",
+      "1.3.0: Redesigned Insights (Reports) screen with Net savings summary, category donut chart, 2x2 cards grid and expandable details",
+      "1.3.0: Redesigned Bank account detail screen and Activity receipt detail view",
+      "1.3.0: Download detailed Activity statements as styled Excel or CSV directly from the Activity tab",
+      "1.3.0: Downloads now show a notification that opens the saved folder and offers Open file",
+      "1.3.0: ORBIT notifications now play a custom ORBIT chime",
       "1.2.2: ORBIT now tells you about a new version by itself, even when it is closed, if Allow reminders is on",
       "1.2.2: If you are several versions behind, the update screen shows what changed in each one",
       "1.2.1: A new tab bar: the highlight slides and the pages glide as you switch",
@@ -22,6 +31,12 @@
       "1.2.0: ORBIT can notify you about new versions even when it is closed, if Allow reminders is on"
     ],
     "fixes": [
+      "1.3.0: Activity + menu now opens smoothly in place without flickering or shifting upward",
+      "1.3.0: Rapid taps on cards and rows no longer open the same screen multiple times",
+      "1.3.0: Add bank, credit card and debit card flows hide or block already-added duplicates",
+      "1.3.0: Card withdrawal and payment forms now show charges and rotation round options directly",
+      "1.3.0: Improved card addition preview with last four digits, limit details and debit card entry",
+      "1.3.0: Even spacing across Home sections and cards, plus faster ledger and chart calculations",
       "1.2.1: Deleting your account now rides out a brief loss of connection, and says why if it stops",
       "1.2.1: ORBIT asks for your fingerprint or screen lock before deleting your account",
       "1.2.1: Opening ORBIT goes to the animated screen without showing the app icon first",
@@ -39,6 +54,32 @@
     "security": []
   },
   "history": [
+    {
+      "versionCode": 7,
+      "versionName": "1.3.0",
+      "notes": {
+        "new": [
+          "Home now shows swipeable due cards for the current bill cycle, colour-coded by days left with a quick Pay button",
+          "Home cards now share the same full card face as the Cards tab, with outstanding, current due, due date and limit meter inside",
+          "A new 6-month Card statement screen with filters and downloadable statements",
+          "Current due now resets automatically each month, with a simpler popup to set, lock or reset it and a green Paid badge once settled",
+          "Redesigned Insights (Reports) screen with Net savings summary, category donut chart, 2x2 cards grid and expandable details",
+          "Redesigned Bank account detail screen and Activity receipt detail view",
+          "Download detailed Activity statements as styled Excel or CSV directly from the Activity tab",
+          "Downloads now show a notification that opens the saved folder and offers Open file",
+          "ORBIT notifications now play a custom ORBIT chime"
+        ],
+        "fixes": [
+          "Activity + menu now opens smoothly in place without flickering or shifting upward",
+          "Rapid taps on cards and rows no longer open the same screen multiple times",
+          "Add bank, credit card and debit card flows hide or block already-added duplicates",
+          "Card withdrawal and payment forms now show charges and rotation round options directly",
+          "Improved card addition preview with last four digits, limit details and debit card entry",
+          "Even spacing across Home sections and cards, plus faster ledger and chart calculations"
+        ],
+        "security": []
+      }
+    },
     {
       "versionCode": 6,
       "versionName": "1.2.2",
