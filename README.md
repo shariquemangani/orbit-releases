@@ -4,7 +4,7 @@ ORBIT is a personal money and credit card tracker for Android, in rupees: bank a
 debit and credit cards, due dates, budgets, goals and reports. You type in your own records.
 It does not connect to your bank, read your SMS or email, or move money.
 
-**Latest version: 1.2.2**
+**Latest version: 1.3.0**
 
 ## Download
 
@@ -28,6 +28,32 @@ The new version installs over the old one and your records stay.
 Do not uninstall first.
 
 ## What changed in each version
+
+### 1.3.0 (29 December 2026)
+
+**New**
+
+- Home now shows swipeable due cards for the current bill cycle, colour-coded by days left with a quick Pay button
+- Home cards now share the same full card face as the Cards tab, with outstanding, current due, due date and limit meter inside
+- A new 6-month Card statement screen with filters and downloadable statements
+- Current due now resets automatically each month, with a simpler popup to set, lock or reset it and a green Paid badge once settled
+- Redesigned Insights (Reports) screen with Net savings summary, category donut chart, 2x2 cards grid and expandable details
+- Redesigned Bank account detail screen and Activity receipt detail view
+- Download detailed Activity statements as styled Excel or CSV directly from the Activity tab
+- Downloads now show a notification that opens the saved folder and offers Open file
+- ORBIT notifications now play a custom ORBIT chime
+
+**Fixed**
+
+- Activity + menu now opens smoothly in place without flickering or shifting upward
+- Rapid taps on cards and rows no longer open the same screen multiple times
+- Add bank, credit card and debit card flows hide or block already-added duplicates
+- Card withdrawal and payment forms now show charges and rotation round options directly
+- Improved card addition preview with last four digits, limit details and debit card entry
+- Even spacing across Home sections and cards, plus faster ledger and chart calculations
+
+[orbit-1.3.0.apk](https://github.com/shariquemangani/orbit-releases/releases/download/v1.3.0/orbit-1.3.0.apk), 58 MB  
+SHA-256: `afc86997417c5ba8fc53b9b5eaf788e916e74fc3795f65c2c2271af648cd322e`
 
 ### 1.2.2 (28 December 2026)
 
@@ -103,7 +129,7 @@ SHA-256: `bcf61a18310e324900f3fc714d509b93d51420037a129c7c32393c8b64a415d4`
 Compare the file's SHA-256 with the one listed for its version above. On Windows:
 
 ```powershell
-Get-FileHash .\orbit-1.2.2.apk -Algorithm SHA256
+Get-FileHash .\orbit-1.3.0.apk -Algorithm SHA256
 ```
 
 Every ORBIT release is signed with the same key. Its certificate SHA-256 fingerprint is:
