@@ -1,12 +1,19 @@
 {
-  "versionCode": 7,
-  "versionName": "1.3.0",
-  "date": "2026-12-29",
-  "apkUrl": "https://github.com/shariquemangani/orbit-releases/releases/download/v1.3.0/orbit-1.3.0.apk",
-  "sha256": "afc86997417c5ba8fc53b9b5eaf788e916e74fc3795f65c2c2271af648cd322e",
-  "sizeBytes": 60953909,
+  "versionCode": 8,
+  "versionName": "1.4.0",
+  "date": "2026-12-31",
+  "apkUrl": "https://github.com/shariquemangani/orbit-releases/releases/download/v1.4.0/orbit-1.4.0.apk",
+  "sha256": "ef5aca6d9473c2978007cdad160836af5364eef4f76c7f34d0e9f70759f4c0c1",
+  "sizeBytes": 61142749,
   "notes": {
     "new": [
+      "1.4.0: Manage tab with Safe to spend commitment bar, People & debts tracker, and 2x2 Planning grid",
+      "1.4.0: People & personal debts screens to track money borrowed or lent, partial repayments, and reminders",
+      "1.4.0: Unified 30-day money calendar combining card dues, statement dates, salary, bills, and personal debt dates",
+      "1.4.0: Quick Rotate flow on card Rotation to record multiple Pay + Withdraw cycles in one tap",
+      "1.4.0: Swipe smoothly between Credit and Debit cards on the Cards tab and across Account sections",
+      "1.4.0: Quick Fill smart entry parser to fill fields from a typed line or pasted SMS",
+      "1.4.0: Screen-matched shimmer skeletons and smooth arrival animations across tabs and detail screens",
       "1.3.0: Home now shows swipeable due cards for the current bill cycle, colour-coded by days left with a quick Pay button",
       "1.3.0: Home cards now share the same full card face as the Cards tab, with outstanding, current due, due date and limit meter inside",
       "1.3.0: A new 6-month Card statement screen with filters and downloadable statements",
@@ -31,6 +38,10 @@
       "1.2.0: ORBIT can notify you about new versions even when it is closed, if Allow reminders is on"
     ],
     "fixes": [
+      "1.4.0: Receiving bank history for card withdrawals now shows Bank Credit cleanly without showing card charges or Withdrawal tags",
+      "1.4.0: Brightened dark card and bank colours on dark surfaces and modal dropdown sheets",
+      "1.4.0: Removed confusing daily spend strip from Home while keeping full Safe to spend breakdown on Manage",
+      "1.4.0: Replaced withdrawal Round dropdown with a 1-tap Track in Rotation toggle that auto-continues open rounds",
       "1.3.0: Activity + menu now opens smoothly in place without flickering or shifting upward",
       "1.3.0: Rapid taps on cards and rows no longer open the same screen multiple times",
       "1.3.0: Add bank, credit card and debit card flows hide or block already-added duplicates",
@@ -54,6 +65,28 @@
     "security": []
   },
   "history": [
+    {
+      "versionCode": 8,
+      "versionName": "1.4.0",
+      "notes": {
+        "new": [
+          "Manage tab with Safe to spend commitment bar, People & debts tracker, and 2x2 Planning grid",
+          "People & personal debts screens to track money borrowed or lent, partial repayments, and reminders",
+          "Unified 30-day money calendar combining card dues, statement dates, salary, bills, and personal debt dates",
+          "Quick Rotate flow on card Rotation to record multiple Pay + Withdraw cycles in one tap",
+          "Swipe smoothly between Credit and Debit cards on the Cards tab and across Account sections",
+          "Quick Fill smart entry parser to fill fields from a typed line or pasted SMS",
+          "Screen-matched shimmer skeletons and smooth arrival animations across tabs and detail screens"
+        ],
+        "fixes": [
+          "Receiving bank history for card withdrawals now shows Bank Credit cleanly without showing card charges or Withdrawal tags",
+          "Brightened dark card and bank colours on dark surfaces and modal dropdown sheets",
+          "Removed confusing daily spend strip from Home while keeping full Safe to spend breakdown on Manage",
+          "Replaced withdrawal Round dropdown with a 1-tap Track in Rotation toggle that auto-continues open rounds"
+        ],
+        "security": []
+      }
+    },
     {
       "versionCode": 7,
       "versionName": "1.3.0",
